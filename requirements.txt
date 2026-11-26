@@ -1,0 +1,27 @@
+"""AQUAVISION AI 2.0 - Requirements.
+
+Underwater Computer Vision and Video Inspection Platform.
+"""
+
+# Core
+torch>=2.0.0
+torchvision>=0.18.0
+numpy>=1.24.0
+opencv-python>=4.10.0
+
+# Computer Vision
+ultralytics>=8.0.0  # YOLOv8 (FathomNet detector)
+ Pillow>=10.0.0     # Image handling
+
+# Streaming & Web
+streamlit>=1.30.0   # Dashboard framework
+
+# Math & Utilities
+scipy>=1.10.0
+tqdm>=4.66.0
+
+# PDF Reports (optional)
+fpdf2>=2.7.0        # PDF generation
+
+# ByteTrack (included in tracker module, no separate dep needed)
+# ultralytics provides built-in tracking capabilities
